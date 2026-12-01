@@ -1,11 +1,11 @@
 # 고정완(高靜完)
 
-## 경력 (6년차)
+## 경력
 
-- [SumOne](https://www.monymony.co/) 백엔드 개발자 *(2025.05.12 - 2025.08.14)*
-  - TypeScript, NestJS, GraphQL, PostgreSQL, DynamoDB
-  - 1900만 회원의 커플 다이어리 서비스 DB를 PostgreSQL 에서 DynamoDB 로 마이그레이션
-- [Dreamfora](https://github.com/ghojeong/resume/blob/main/dreamfora/README.md) 백엔드 테크리드 *(2021.08.25 - 2025.03.25)*
+- 빗썸 채널AI서비스 개발자 *(2025.09.01 - )*
+  - Java, Spring Boot, Redis, Kafka
+  - [**빗썸 AI**](https://www.bithumb.com/react/ai-contents/ai-hub) 프로젝트 리딩
+- [Dreamfora](https://github.com/ghojeong/resume/blob/main/dreamfora/README.md) 백엔드 개발자 *(2021.08.25 - 2025.03.25)*
   - Java, Spring Boot, Spring Security, JPA, MariaDB
   - 200만 유저가 사용하는 B2C 목표관리 서비스를 개발 및 운영
 - [Ecube Labs](https://github.com/ghojeong/resume/blob/main/ecubelabs/README.md) 웹 개발자 *(2018.10.15 - 2020.12.28)*
